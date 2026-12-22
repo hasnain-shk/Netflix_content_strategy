@@ -1,12 +1,10 @@
-## Netflix Content Strategy
-
-What can Netflix's content catalog reveal about its global content strategy?
+### Netflix Content Strategy
 
 This project analyzes Netflix's Movies and TV Shows catalog to uncover content distribution patterns, regional trends, genre preferences, and opportunities for strategic content planning.
 
 The objective was to transform raw catalog data into meaningful business insights and recommendations through Exploratory Data Analysis (EDA).
 
-## Business Insights & Recommendations
+### Business Insights & Recommendations
 
 Evaluate regional content opportunities to strengthen localized content strategies.
 
@@ -18,14 +16,10 @@ Explore seasonal content addition patterns to support marketing and release plan
 
 Consider family-friendly content as an opportunity to broaden audience appeal.
 
-## Project Deliverables
+### Project Deliverables
 
 Exploratory Data Analysis (EDA)
-
 Data cleaning and preprocessing
-
 Univariate and bivariate analysis
-
 Business-oriented data visualizations
-
 Strategic recommendations based on analytical findings
